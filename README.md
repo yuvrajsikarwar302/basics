@@ -1,4 +1,4 @@
 # basics
 learning basics
 <br>
-author=yuvraj singh sikarwar
+author=yuvraj singh sikarwar ,bastoli
